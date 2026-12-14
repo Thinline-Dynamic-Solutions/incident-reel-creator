@@ -1,7 +1,7 @@
 // Package reel turns a set of radio transmissions into a captioned vertical
-// video. It has no database, no posting, and no product branding: you give it
-// an Incident (title, place, transcripts, audio files), it writes reel.json
-// plus cleaned WAV clips, and Remotion renders the MP4.
+// video. It has no database and no product branding: you give it an Incident
+// (title, place, transcripts, audio files), it writes reel.json plus cleaned
+// WAV clips, and Remotion renders the MP4. Posting is a separate command.
 package reel
 
 // Spec is reel.json, read by the Remotion project in renderer/.

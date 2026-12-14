@@ -3,4 +3,6 @@ out/
 renderer/node_modules/
 renderer/out/
 *.mp4
+!examples/reel.mp4
+.env
 .DS_Store

@@ -873,10 +873,9 @@
    ]
   }
  ],
- "brand": {
+  "brand": {
   "name": "Incident Reel",
   "tagline": "Radio traffic, as it happens",
-  "logo": "logo.png",
   "cta": "Follow for live updates",
   "footer": ""
  }
