@@ -4,7 +4,7 @@ Turns radio traffic about one incident into a captioned vertical video (1080×19
 
 ## Sample reel
 
-This is a finished render of the example job: a shots-reported call, the map, word-timed captions, time jumps, and the outcome. Press play for the radio audio.
+This is a finished render of the example job: a shots-reported call, the map, word-timed captions, time jumps, and the outcome. Click **reel.mp4** to open the player, then press play for the radio audio.
 
 https://github.com/user-attachments/assets/4baeb3c5-f8ba-47b8-af14-8f798ea1f6e6
 
