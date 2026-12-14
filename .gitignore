@@ -1,0 +1,6 @@
+work/
+out/
+renderer/node_modules/
+renderer/out/
+*.mp4
+.DS_Store
