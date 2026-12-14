@@ -4,13 +4,11 @@ Turns radio traffic about one incident into a captioned vertical video (1080×19
 
 ## Sample reel
 
-This is a finished render of the example job: a shots-reported call, the map, word-timed captions, time jumps, and the outcome.
+This is a finished render of the example job: a shots-reported call, the map, word-timed captions, time jumps, and the outcome. Press play for the radio audio.
 
-![Sample incident reel](examples/reel.gif)
+https://github.com/user-attachments/assets/4baeb3c5-f8ba-47b8-af14-8f798ea1f6e6
 
-[Watch the MP4 with radio audio](examples/reel.mp4)
-
-The silent GIF is only for this page. The MP4 is the real output.
+The same MP4 is in [`examples/reel.mp4`](examples/reel.mp4).
 
 ## What it does
 
